@@ -30,7 +30,14 @@ The core components of the daily soil-water balance include direct water inputs,
 
 Please cite this paper if you want to use this dataset in your research (papers, book chapters, conference proceedings, software, etc)
 
-TBA
+@inproceedings{romeo2025data,
+  title={Data-Driven Soil Moisture Prediction and Irrigation Scheduling with Recurrent Neural Networks},
+  author={Romeo, Laura and Coratelli, Antonio and Petitti, Antonio},
+  booktitle={2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)},
+  pages={1--6},
+  year={2025},
+  organization={IEEE}
+}
 
 ## Contacts
 
